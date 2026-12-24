@@ -12,6 +12,8 @@ I first came here through machine learning, data science and XR, so the code sid
 **[Huntin Buddies](https://www.artstation.com/artwork/4NWKNl)** · Game, characters<br>
 **[The Last King](https://www.artstation.com/artwork/K3m8YX)** · Game, armor progression<br>
 **ZilThugz** · NFT collection, lead 3D artist<br>
+**TapiBusinessWorld** · VR Walkthrough<br>
+**SquadLegacy** · Sci-Fi FPS Game<br>
 **WazirX NFT** · India's first AR NFTs on the platform<br>
 **Xayorg** · AI virtual assistant
 
@@ -19,9 +21,8 @@ There's a lot more on [ArtStation](https://www.artstation.com/avranakul) and [In
 
 ### Building now
 
-**ae-reanimate** · Claude skill, *coming soon*<br>
-Drop in a video or a link. Get the motion back as an After Effects file you can edit.<br>
-<sub>Built on [reanimate](https://github.com/niazmorshed2007/reanimate) by niazmorshed2007.</sub>
+**ae-reanimate** · Claude skill<br>
+Drop in a video. Get the motion back as an After Effects file you can edit.<br>
 
 More tools and plugins will land here as they're ready.
 
