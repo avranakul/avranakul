@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Ávra-N. From thought to something real. 3D, technical art, creative direction." />
+<img src="./assets/monoheader.svg" width="100%" alt="Ávra-N. From thought to something real. 3D, technical art, creative direction." />
 
 ## I'm Nakul Saxena. I work in 3D as Ávra-N.
 
